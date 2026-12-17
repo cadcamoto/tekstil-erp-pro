@@ -1,0 +1,33 @@
+TekstilERP Pro — Masaüstü Uygulaması Kurulum ve Kullanım Kılavuzu
+================================================================
+
+Bu paket, TekstilERP Pro'yu bilgisayarınızda iki farklı yöntemle
+gerçek masaüstü uygulaması olarak çalıştırmanız için hazırlanmıştır:
+
+----------------------------------------------------------------
+YÖNTEM 1: SIFIR KURULUMLA HEMEN KULLANIN (ÖNERİLEN / ANINDA)
+----------------------------------------------------------------
+1. Bu ZIP dosyasını bilgisayarınızda bir klasöre çıkartın (Örn: C:\TekstilERP).
+2. Windows için: "TekstilERP_Baslat.bat" dosyasına çift tıklayın.
+   macOS için:   "TekstilERP_Baslat.command" dosyasına çift tıklayın.
+3. Uygulama, tarayıcı adres çubuğu olmadan doğrudan yerel masaüstü
+   penceresi olarak açılır.
+4. Bilgisayarınızda Python kuruluysa tüm verileriniz otomatik olarak
+   klasör içindeki "veri\erp_data.json" dosyasına kaydedilir ve her
+   gün otomatik yedek alınır.
+
+----------------------------------------------------------------
+YÖNTEM 2: GERÇEK WINDOWS .EXE / macOS .DMG KURULUM DOSYASI ÜRETİN
+----------------------------------------------------------------
+Uygulamayı başlat menüsüne kurulan, kendi yerel menüsüne (Dosya >
+PDF Yazdır, Yedek Al, Belgelerim\TekstilERP-Veri klasörüne kayıt)
+sahip bağımsız Electron (.exe / .dmg) uygulamasına dönüştürmek için:
+
+1. Bilgisayarınızda Node.js (https://nodejs.org) kurulu olmalıdır.
+2. Windows'ta "EXE_Olustur_Windows.bat" dosyasına çift tıklayın.
+   (Alternatif olarak terminalde: npm install && npm run build:win)
+3. İşlem tamamlandığında "dist" klasöründe hem kurulum dosyası
+   ("TekstilERP Pro Setup 1.0.0.exe") hem de kurulmadan çalışan
+   taşınabilir EXE dosyası hazır olur.
+   - macOS için: npm install && npm run build:mac
+   - Linux için: npm install && npm run build:linux
